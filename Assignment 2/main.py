@@ -1,20 +1,13 @@
+from sandwich_maker import SandwichMaker
+from data import *
+from cashier import Cashier
+
 #Sandwich Maker Program
 #A virtual sandwich vending machine that manages ingredients,
 #processes coin payments, and prepares sandwiches of various sizes.
 
-### Complete functions ###
-
-class SandwichMachine:
-
-    def __init__(self, machine_resources):
-        """Receives resources as input.
-           Hint: bind input variable to self variable"""
-        self.machine_resources = machine_resources
-
-
-### Make an instance of SandwichMachine class and write the rest of the codes ###
-
-machine = SandwichMachine(resources)
+machine = SandwichMaker(resources)
+cashier = Cashier()
 
 is_on = True
 while is_on:
@@ -36,8 +29,8 @@ while is_on:
         cost = recipe["cost"]
 
         if machine.check_resources(ingredients):
-            coins = machine.process_coins()
-            if machine.transaction_result(coins, cost):
+            coins = cashier.process_coins()
+            if cashier.transaction_result(coins, cost):
                 machine.make_sandwich(choice, ingredients)
 
     else:

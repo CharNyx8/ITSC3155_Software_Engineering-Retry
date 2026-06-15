@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="d05c7f78-e30d-46de-932f-7e3b1b927e89" name="Changes" comment="refactor: move process_coins and transaction_result from main.py to cashier.py">
+    <list default="true" id="d05c7f78-e30d-46de-932f-7e3b1b927e89" name="Changes" comment="refactor: remove duplicate data already in data.py, move check_resources and make_sandwich to sandwich_maker.py">
       <change beforePath="$PROJECT_DIR$/Assignment 2/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/Assignment 2/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assignment 2/sandwich_maker.py" beforeDir="false" afterPath="$PROJECT_DIR$/Assignment 2/sandwich_maker.py" afterDir="false" />
     </list>
@@ -36,6 +36,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -65,7 +66,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1781482700308</updated>
-      <workItem from="1781482701349" duration="1053000" />
+      <workItem from="1781482701349" duration="1603000" />
     </task>
     <task id="LOCAL-00001" summary="refactor: move process_coins and transaction_result from main.py to cashier.py">
       <option name="closed" value="true" />
@@ -75,7 +76,15 @@
       <option name="project" value="LOCAL" />
       <updated>1781483559090</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="refactor: remove duplicate data already in data.py, move check_resources and make_sandwich to sandwich_maker.py">
+      <option name="closed" value="true" />
+      <created>1781483858578</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1781483858578</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -83,6 +92,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="refactor: move process_coins and transaction_result from main.py to cashier.py" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor: move process_coins and transaction_result from main.py to cashier.py" />
+    <MESSAGE value="refactor: remove duplicate data already in data.py, move check_resources and make_sandwich to sandwich_maker.py" />
+    <option name="LAST_COMMIT_MESSAGE" value="refactor: remove duplicate data already in data.py, move check_resources and make_sandwich to sandwich_maker.py" />
   </component>
 </project>
